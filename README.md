@@ -10,7 +10,7 @@
 <br/><br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ashutoshs123445-code)
-[![Portfolio](https://img.shields.io/badge/Personal-Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=39FF88)](YOUR_PERSONAL_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Personal-Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=39FF88)](ashutoshsingh.online)
 
 </div>
 
