@@ -117,6 +117,7 @@ An intelligent personal assistant concept inspired by next-generation voice-powe
 - Voice-powered assistant concept
 - AI interaction
 - Futuristic interface
+- [ ACCESS PROJECT →](https://jarvis.ashutoshsingh.online)
 
 ### [05] DIVYA JYOTI PUBLIC SCHOOL — Web Project
 
@@ -149,22 +150,7 @@ An AI and hardware integration project designed to monitor driver eye activity a
 
 ---
 
-## `04` // CURRENTLY EXPLORING
 
-```bash
-$ learning --continuous
-
-> Artificial Intelligence
-> Computer Vision
-> Software Engineering
-> Web Application Development
-> Hardware-Software Integration
-> Open Source Collaboration
-
-STATUS: ALWAYS_LEARNING
-```
-
----
 
 ## `05` // GITHUB ACTIVITY
 
@@ -187,7 +173,7 @@ STATUS: ALWAYS_LEARNING
 **Have an idea? Let's build something meaningful.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/ashutoshs123445-code)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=39FF88)](YOUR_PERSONAL_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=39FF88)](https://ashutoshsingh.online)
 
 <br/>
 
