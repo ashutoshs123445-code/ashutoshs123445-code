@@ -44,4 +44,4 @@ I build practical software projects across web development, computer vision, and
 
 ---
 
-*AI is a tool. Engineering is still human.*
+*AI is a tool. Engineer is still human.*
