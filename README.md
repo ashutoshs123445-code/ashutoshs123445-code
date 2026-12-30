@@ -16,10 +16,10 @@ I build practical software projects across web development, computer vision, and
 
 | Project | What it is |
 |---|---|
-| [Flux](https://flux-projects.github.io/Flux/) | Academic hub and student-focused learning platform |
+| [Flux](https://flux.ashutoshsingh.online) | Academic hub and student-focused learning platform |
 | [Nova](https://ashutoshs123445-code.github.io/Nova-/) | Experimental AI and gesture-interaction project |
-| [Dostify](https://dostify-collegefun.github.io/Dostify/#/home) | College community platform |
-| [Parakh / Face Recognition](https://ashutoshs123445-code.github.io/Face-recognition-/) | Face-recognition and attendance automation project |
+| [Dostify](https://dostify.ashutoshsingh.online) | College community platform |
+| [Parakh / Face Recognition](https://parakh.ashutoshsingh.online) | Face-recognition and attendance automation project |
 | [Jarvis](https://jarvis.ashutoshsingh.online) | AI personal-assistant project |
 | [DJPS](https://djps.in) | Website for Divya Jyoti Public School |
 
