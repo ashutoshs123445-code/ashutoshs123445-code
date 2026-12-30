@@ -6,6 +6,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashutoshsingh.online-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ashutoshsingh.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashutosh_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-singh-998772380/)
+[![Instagram](https://img.shields.io/badge/Instagram-ashu_singh9336-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ashu_singh9336/)
+[![GitHub](https://img.shields.io/badge/GitHub-@ashutoshs123445--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashutoshs123445-code)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashutoshs123445@gmail.com)
 
 </div>
@@ -56,6 +58,8 @@ I am open to internships, collaborative projects, and conversations about softwa
 
 - **Portfolio:** https://ashutoshsingh.online
 - **LinkedIn:** https://www.linkedin.com/in/ashutosh-singh-998772380/
+- **Instagram:** https://www.instagram.com/ashu_singh9336/
+- **GitHub:** https://github.com/ashutoshs123445-code
 - **Email:** ashutoshs123445@gmail.com
 
 <div align="center">
