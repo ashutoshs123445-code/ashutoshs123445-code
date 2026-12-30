@@ -28,6 +28,7 @@ I am a software developer focused on building practical, accessible products acr
 | [Flux](https://flux.ashutoshsingh.online) | Academic hub for student-focused learning and resources | HTML, CSS, JavaScript |
 | [Nova](https://ashutoshs123445-code.github.io/Nova-/) | Experimental AI and gesture-interaction project | AI, Computer Vision, Web Technologies |
 | [Jarvis](https://jarvis.ashutoshsingh.online) | AI personal-assistant project | Python, Automation, Web Technologies |
+| [DJPS](https://djps.in) | School website for Divya Jyoti Public School | HTML, CSS, JavaScript |
 
 ## Technology Stack
 
