@@ -6,6 +6,7 @@ I build practical software projects across web development, computer vision, and
 
 - **Portfolio:** [ashutoshsingh.online](https://ashutoshsingh.online)
 - **GitHub:** [@ashutoshs123445-code](https://github.com/ashutoshs123445-code)
+- **Instagram:** [@ashu_singh9336](https://www.instagram.com/ashu_singh9336/)
 - **Email:** [ashutoshs123445@gmail.com](mailto:ashutoshs123445@gmail.com)
 
 ---
@@ -20,7 +21,7 @@ I build practical software projects across web development, computer vision, and
 | [Parakh / Face Recognition](https://ashutoshs123445-code.github.io/Face-recognition-/) | Face-recognition and attendance automation project |
 | [Jarvis](https://jarvis.ashutoshsingh.online) | AI personal-assistant project |
 | [DJPS](https://djps.in) | Website for Divya Jyoti Public School |
- 
+
 ## Technologies
 
 **Languages:** Python · C · JavaScript
