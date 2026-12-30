@@ -6,6 +6,7 @@ I build practical software projects across web development, computer vision, and
 
 - **Portfolio:** [ashutoshsingh.online](https://ashutoshsingh.online)
 - **GitHub:** [@ashutoshs123445-code](https://github.com/ashutoshs123445-code)
+- **LinkedIn:** [Ashutosh Singh](https://www.linkedin.com/in/ashutosh-singh-998772380/)
 - **Instagram:** [@ashu_singh9336](https://www.instagram.com/ashu_singh9336/)
 - **Email:** [ashutoshs123445@gmail.com](mailto:ashutoshs123445@gmail.com)
 
